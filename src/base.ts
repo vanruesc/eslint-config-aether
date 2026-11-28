@@ -129,6 +129,10 @@ export default {
 		"@stylistic/type-generic-spacing": "warn",
 		"@stylistic/wrap-iife": "warn",
 		"jsdoc/check-alignment": "warn",
+		"jsdoc/multiline-blocks": ["warn", {
+			noSingleLineBlocks: true,
+			singleLineTags: []
+		}],
 		"jsdoc/require-jsdoc": "off",
 		"jsdoc/tag-lines": ["warn", "any", {
 			"startLines": 1
