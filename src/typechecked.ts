@@ -40,7 +40,7 @@ export default {
 			},
 			{
 				"selector": ["variable", "accessor"],
-				"format": ["camelCase", "UPPER_CASE"]
+				"format": ["camelCase", "PascalCase", "UPPER_CASE"]
 			},
 			{
 				"selector": ["parameter", "property"],
