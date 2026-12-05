@@ -85,7 +85,6 @@ export default {
 		"@stylistic/key-spacing": "warn",
 		"@stylistic/keyword-spacing": ["warn", {
 			"overrides": {
-				"catch": { "after": false },
 				"if": { "after": false },
 				"for": { "after": false },
 				"switch": { "after": false },

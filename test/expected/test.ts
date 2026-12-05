@@ -37,6 +37,16 @@ btn.addEventListener("click", () => {
 
 	}
 
+	try {
+
+		console.log("trying");
+
+	} catch {
+
+		console.log("catching");
+
+	}
+
 });
 
 export default undefined;

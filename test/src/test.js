@@ -34,6 +34,10 @@ btn !== undefined) {
 
 	}
 
+	try{console.log("trying");
+	}catch{console.log("catching");
+	}
+
 });
 
 
