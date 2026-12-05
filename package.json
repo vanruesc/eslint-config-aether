@@ -1,6 +1,6 @@
 {
 	"name": "eslint-config-aether",
-	"version": "3.3.2",
+	"version": "3.4.0",
 	"description": "A custom code style for ESLint.",
 	"license": "Zlib",
 	"author": "Raoul van Rüschen <vanruesc@outlook.de>",
