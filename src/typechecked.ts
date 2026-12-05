@@ -25,7 +25,8 @@ export default {
 		"prefer-const": "warn",
 		"@typescript-eslint/class-literal-property-style": "warn",
 		"@typescript-eslint/dot-notation": "warn",
-		"@typescript-eslint/naming-convention": ["warn",
+		"@typescript-eslint/naming-convention": [
+			"warn",
 			{
 				"selector": "default",
 				"format": ["camelCase"]

@@ -67,7 +67,6 @@ export default {
 		"no-var": "error",
 		"prefer-const": "warn",
 		"yoda": ["warn", "never"],
-		"@stylistic/array-bracket-spacing": ["warn", "never"],
 		"@stylistic/block-spacing": ["warn", "always"],
 		"@stylistic/brace-style": ["warn", "1tbs", {
 			"allowSingleLine": true
@@ -95,6 +94,14 @@ export default {
 			"exceptAfterSingleLine": true
 		}],
 		"@stylistic/lines-around-comment": "warn",
+		"@stylistic/list-style": ["warn", {
+			"overrides": {
+				"()": "off",
+				"<>": "off",
+				"[]": { "empty": "never" },
+				"TSTupleType": "off"
+			}
+		}],
 		"@stylistic/max-len": ["warn", {
 			"code": 120,
 			"tabWidth": 2,
@@ -110,7 +117,6 @@ export default {
 		"@stylistic/no-multi-spaces": "warn",
 		"@stylistic/no-trailing-spaces": "warn",
 		"@stylistic/no-whitespace-before-property": "warn",
-		"@stylistic/object-curly-spacing": ["warn", "always"],
 		"@stylistic/padded-blocks": ["warn", "always", {
 			"allowSingleLineBlocks": true
 		}],
