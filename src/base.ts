@@ -98,8 +98,7 @@ export default {
 			"overrides": {
 				"()": "off",
 				"<>": "off",
-				"[]": { "empty": "never" },
-				"TSTupleType": "off"
+				"[]": { "empty": "never" }
 			}
 		}],
 		"@stylistic/max-len": ["warn", {
