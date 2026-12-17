@@ -1,5 +1,13 @@
 let btn = document.getElementById('btn') !;
 var count = 0 ;
+export interface Foo {
+
+	/**
+	 * Baz.
+	 */
+	bar: number;
+
+}
 /* block comment*/
 
 const o = { value: undefined as HTMLElement | undefined };

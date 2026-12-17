@@ -49,4 +49,8 @@ btn.addEventListener("click", () => {
 
 });
 
+export const arr = new Float32Array([
+	0.0, -0.25, 0.25
+]);
+
 export default undefined;
