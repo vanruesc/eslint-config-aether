@@ -98,7 +98,8 @@ export default {
 			"overrides": {
 				"()": "off",
 				"<>": "off",
-				"[]": { "empty": "never" }
+				"[]": { "empty": "never" },
+				"ArrayExpression": "off"
 			}
 		}],
 		"@stylistic/max-len": ["warn", {
