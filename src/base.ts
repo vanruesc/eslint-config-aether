@@ -98,7 +98,7 @@ export default {
 		}],
 		"@stylistic/lines-around-comment": ["warn", {
 			"beforeBlockComment": true,
-			"beforeLineComment": true
+			"beforeLineComment": false
 		}],
 		"@stylistic-jsdoc/lines-around-comment": ["warn", {
 			"beforeBlockComment": false,

@@ -2,6 +2,7 @@ const btn = document.getElementById('btn');
 var count = 0 ;
 /* block comment*/
 const o = { value: undefined };
+// comment between statements
 const foo = (arg) => o.value ? 1 : 0;
 
 /**

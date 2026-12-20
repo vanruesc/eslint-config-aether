@@ -8,6 +8,7 @@ export interface Foo {
 }
 /* block comment*/
 const o = { value: undefined as HTMLElement | undefined };
+// comment between statements
 const foo = <  T >(arg: T) => o.value !== undefined ? 1 : 0;
 
 /**
