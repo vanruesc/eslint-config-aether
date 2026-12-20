@@ -1,12 +1,17 @@
 import { ConfigObject } from "@eslint/core";
 import ts from "typescript-eslint";
+import paddedInterfaceBlocks from "./rules/padded-interface-blocks.js";
 
 export default {
 	files: [
 		"**/*.ts"
 	],
 	plugins: {
-		"@typescript-eslint": ts.plugin
+		"@typescript-eslint": ts.plugin,
+		"@aether": {
+			meta: { name: "eslint-config-aether" },
+			rules: { "padded-interface-blocks": paddedInterfaceBlocks }
+		}
 	},
 	languageOptions: {
 		parser: ts.parser,
@@ -23,6 +28,7 @@ export default {
 		"no-underscore-dangle": "off",
 		"no-unused-vars": "off",
 		"prefer-const": "warn",
+		"@aether/padded-interface-blocks": "warn",
 		"@typescript-eslint/class-literal-property-style": "warn",
 		"@typescript-eslint/dot-notation": "warn",
 		"@typescript-eslint/naming-convention": [
