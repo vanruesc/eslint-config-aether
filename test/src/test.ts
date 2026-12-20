@@ -1,15 +1,12 @@
 let btn = document.getElementById('btn') !;
 var count = 0 ;
 export interface Foo {
-
 	/**
 	 * Baz.
 	 */
 	bar: number;
-
 }
 /* block comment*/
-
 const o = { value: undefined as HTMLElement | undefined };
 const foo = <  T >(arg: T) => o.value !== undefined ? 1 : 0;
 
@@ -35,7 +32,8 @@ btn! .addEventListener(`click`, () => {
 
 		void foo (0);
 
-	if(count === 0 &&
+	const flag = true;
+	if(flag &&count === 0 &&
 btn !== undefined) {
 
 		/*test*/

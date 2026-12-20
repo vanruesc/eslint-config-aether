@@ -5,12 +5,12 @@ export interface Foo {
 	/**
 	 * Baz.
 	 */
+
 	bar: number;
 
 }
 
 /* block comment */
-
 const o = { value: undefined as HTMLElement | undefined };
 const foo = <T>(arg: T) => o.value !== undefined ? 1 : 0;
 
@@ -20,6 +20,7 @@ const foo = <T>(arg: T) => o.value !== undefined ? 1 : 0;
  * @param timestamp - a timestamp
  * @param test - test
  */
+
 function render(timestamp: number, test?: unknown): void {
 
 	btn.innerText = `Count: ${count}`;
@@ -38,7 +39,9 @@ btn.addEventListener("click", () => {
 
 	void foo(0);
 
-	if(count === 0 &&
+	const flag = true;
+
+	if(flag && count === 0 &&
 		btn !== undefined) {
 
 		/* test */

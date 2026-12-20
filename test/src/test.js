@@ -1,7 +1,6 @@
 const btn = document.getElementById('btn');
 var count = 0 ;
 /* block comment*/
-
 const o = { value: undefined };
 const foo = (arg) => o.value ? 1 : 0;
 
@@ -27,7 +26,8 @@ btn .addEventListener(`click`, () => {
 
 		void foo (0);
 
-	if(count === 0 &&
+	const flag = true;
+	if(flag &&count === 0 &&
 btn !== undefined) {
 
 		/*test*/
