@@ -4,6 +4,8 @@ import stylistic from "@stylistic/eslint-plugin";
 import jsdoc from "eslint-plugin-jsdoc";
 import globals from "globals";
 
+const controlFlowStatements = ["do", "for", "if", "switch", "try", "while"];
+
 export default {
 	files: [
 		"**/*.js",
@@ -120,6 +122,11 @@ export default {
 		"@stylistic/padded-blocks": ["warn", "always", {
 			"allowSingleLineBlocks": true
 		}],
+		"@stylistic/padding-line-between-statements": [
+			"warn",
+			{ "blankLine": "always", "prev": "*", "next": controlFlowStatements },
+			{ "blankLine": "always", "prev": controlFlowStatements, "next": "*" }
+		],
 		"@stylistic/quotes": ["warn", "double"],
 		"@stylistic/semi": ["error", "always"],
 		"@stylistic/semi-spacing": "warn",
