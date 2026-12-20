@@ -13,6 +13,7 @@ export default {
 	],
 	plugins: {
 		"@stylistic": stylistic,
+		"@stylistic-jsdoc": stylistic,
 		js,
 		jsdoc
 	},
@@ -95,7 +96,15 @@ export default {
 		"@stylistic/lines-between-class-members": ["warn", "always", {
 			"exceptAfterSingleLine": true
 		}],
-		"@stylistic/lines-around-comment": "warn",
+		"@stylistic/lines-around-comment": ["warn", {
+			"beforeBlockComment": true,
+			"beforeLineComment": true
+		}],
+		"@stylistic-jsdoc/lines-around-comment": ["warn", {
+			"beforeBlockComment": false,
+			"afterBlockComment": true,
+			"ignorePattern": "^(?!\\*\\s)"
+		}],
 		"@stylistic/list-style": ["warn", {
 			"overrides": {
 				"()": "off",
